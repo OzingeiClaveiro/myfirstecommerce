@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+   <link rel="stylesheet" href="Elementos/css/index.css">
+   <link rel="shortcut icon" href="Elementos/img/SAGE.jpg" type="image/x-icon">
+    <title>Pagina Inical do Sage</title>
+  
+</head>
+<body>
+    <main>
+<header class="main-header">
+    <nav class="links-no-responsive">
+        <h2>
+        <img src="Elementos/img/SAGE.jpg" height="35px">
+        SAGE</h2>
+    <button onclick="menuDisplay()"><img src="Elementos/img/menu-hamburguer.png" class="icon" height="20px"></button>
+
+</nav>
+    <ul class="second-header">
+      
+        <li><a href="Administracao/loginUsuario.php">Login De Usuário</a></li>
+   
+        <li><a href="">Guia de Usuário</a></li>
+    </ul>
+<nav class="responsive-menu">
+      <button onclick="blockMenu()" class="icon"><img src="Elementos/img/cruz.png"height="20px"></button>
+
+    <ul>
+        <li><a href="Administracao/loginUsuario.php">Login De Usuário</a></li>
+    
+        <li><a href="">Guia de Usuário</a></li> 
+       </ul>
+</nav>
+
+</header>
+     
+ <section class="texto-principal">
+
+     <h1>BEM-VINDO AO SAGE</h1>
+    <br><br>
+    <p>SAGE (Sistema Aberto de Gestão de Estoque) é um Software livre que permite que você e faça a gestã e a organização do inventário de sua loja, cantina, ou supermercado sem qualquer custo!
+    Com Funcionalidades administrativas equiparadas a do Excel e do ERP Primavera, o SAGE é capaz de gerar relatórios financeiros de vendas, entradas e saídas de armazém, dar e um controle administrativo amplo simples e seguro a muitas empresas. O que está a espera?
+    <br><br>
+    <b>DESFRUTE DO SAGE</b>
+    </p>
+</section>
+</main>
+<script>
+ function menuDisplay() {
+ document.getElementsByClassName("responsive-menu")[0].style.display = "block";
+}
+function blockMenu() {
+    document.getElementsByClassName("responsive-menu")[0].style.display = "none";
+}
+</script>
+</body>
+</html>

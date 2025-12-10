@@ -1,0 +1,107 @@
+.form-empresa{ 
+    position: absolute;
+    top: 35%; left: 50%;
+    transform: translate(-40%,-50%);
+    padding: 50px;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+    background-color: aliceblue;
+    width: 50%;
+}
+.form-empresa h3{ 
+text-transform: uppercase;    text-align: center;
+    font-size: 21px;
+    color: rgba(2, 44, 99, 0.9);
+    font-weight: lighter;
+    padding-right: 2pc;
+}
+.form-empresa form .all-elements{ 
+    display: flex;
+    align-items: center;
+}
+.form-empresa form .all-elements .separate-elements input{ 
+    padding: 6px;
+    width: 120%;
+    border: none;
+    background-color: rgba(7, 41, 73, 0.3);
+    border-radius: 6px;
+    color: rgba(2, 44, 99, 0.9); 
+    outline: none;
+}
+.form-empresa form .all-elements .separete-selects{ 
+    margin: 0 4.9rem;
+}
+.form-empresa form .all-elements .separete-selects input{ 
+    padding: 6px;
+    width: 150%;
+    border: none;
+    background-color: rgba(7, 41, 73, 0.3);
+    border-radius: 6px;
+    color: rgba(2, 44, 99, 0.9); 
+    outline: none;
+}
+
+.form-empresa form .all-elements .separete-selects select{ 
+ padding: 6px;
+    width: 150%;
+    border: none;
+    background-color: rgba(7, 41, 73, 0.3);
+    border-radius: 6px;
+    color: rgba(2, 44, 99, 0.9);
+}   
+.separete-selects{ 
+    margin-top: -0.1pc;
+}
+.form-empresa form label{ 
+    color: rgba(2, 44, 99, 0.9);
+    font-size: 16px;
+}
+.separete-selects #input{ 
+    padding: 8px;
+    width: 150%;
+    border: none;
+    background-color:  rgba(2, 44, 99, 0.9);
+    border-radius: 7px;
+    color: aliceblue;
+     font-weight: bold;
+}
+.separete-selects #input:hover{ 
+    background-color: rgb(1, 47, 90);
+    color: dodgerblue;
+}
+@media screen and (max-width: 1000px) {
+    .form-empresa form .all-elements{ 
+    display: flex;
+    flex-direction: column;
+}
+.form-empresa{
+text-align: center;
+position: relative;
+top: 50%; left: 36%;
+width: 110%;
+}
+
+.form-empresa h3{
+    font-size: 15px;
+    text-align: center;
+
+}
+.form-empresa .all-elements{ 
+    display: flex;
+    flex-direction: column;
+}
+
+.form-empresa form .all-elements .separete-selects{ 
+    margin-left: 4rem;
+}
+.form-empresa form .all-elements .separete-selects input{ 
+    align-items: center;
+ width: 125%;
+}
+.form-empresa form .all-elements .separete-selects select{ 
+    width: 125%;
+}
+.form-empresa form .all-elements .separete-selects #input{
+  width: 125%;   
+}
+}

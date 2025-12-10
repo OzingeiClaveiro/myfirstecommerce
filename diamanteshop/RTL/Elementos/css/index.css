@@ -1,0 +1,137 @@
+*{
+    margin: 0; padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background: url(../img/SAGE.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 50%;
+    background-position-y: 2pc;
+}
+main{
+    background: linear-gradient(to left, rgba(2, 44, 99, 0.9),rgba(2, 89, 170, 0.9));
+    height: 100vh;
+    color: wheat;
+    font-family: 'Lucida Sans';
+}
+main .texto-principal{
+    text-align: center;
+    width: 80%;
+  align-items: center;
+ top: 50%; left: 50%;
+ transform: translate(15%,40%);
+}
+ /* ESTOU ESTILIZANDO AGORA O MENU DA NAVBAR */
+ 
+.main-header .links-no-responsive{ 
+    display: flex; 
+    color: gainsboro;
+    padding: 8px;
+    justify-content: space-between;
+}
+.main-header .links-no-responsive button{ 
+    padding: 12px;
+    background-color: transparent;
+    border: none;width: 10%;
+    display: none;
+}
+.main-header .links-no-responsive h2{ 
+    align-items: center;
+    font-size: 40px; padding: 0 0.5rem;
+}
+.main-header .links-no-responsive img{
+ border-radius: 20px;   
+}
+
+
+/* ESTILIZANDO O SEGUNDO grupo de ULs */
+.main-header .second-header{ 
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+    border-top: 1px solid rgba(160, 199, 235, 0.1);
+    border-bottom: 1px solid rgba(160, 199, 235, 0.1);
+    padding: 12px;
+    font-weight: lighter;
+}
+.main-header .second-header li a{ 
+    color: gainsboro;
+}
+
+.main-header .responsive-menu{ display: none;}
+/* ESTILIZANDO OS HOVER DA PAGINA */
+
+.main-header .second-header li a:hover{
+  text-decoration: underline;
+  color: rgba(2, 44, 99, 0.9);
+}
+
+/* ESTILIZANDO OS ELEMENTOS DO CORPO */
+
+.texto-principal h1{
+    font-size: 50px;
+    color: gainsboro;
+}
+.texto-principal p{ 
+    font-size: 18px;
+}
+
+  /* ESTILIZANDO A RESPONSIVIDADE DA PAGINA PRINCIPAL */
+
+  @media screen and (max-width: 1000px) {
+body{ 
+    background-size: cover;
+
+}
+main{
+    width: 100%;
+    height: 150vh;
+}
+.main-header .links-no-responsive button{ 
+    display: block;
+    border-radius: 0;
+}
+.main-header .links-no-responsive button img{ 
+    height: 25px;
+}
+.main-header .second-header{
+    display: none;
+}
+main .texto-principal {
+margin-top:  -6pc;
+}
+.texto-principal h1{ font-size: 30px;}
+
+.main-header .responsive-menu{
+  
+    background-color: rgba(2, 44, 99, 0.7);
+ 
+}
+.main-header .responsive-menu .icon{ 
+    margin: 5px;
+    padding: 14px;
+    border-radius: 60px;
+    background: transparent;
+    border: 1px solid gainsboro;
+}
+
+.main-header .responsive-menu ul{
+    flex-direction: column;
+    display: flex;
+    justify-content: space-evenly;
+    height: 25vh;
+ text-align: center;
+}
+.main-header .responsive-menu ul li{display: block; padding: 10px;}
+.main-header .responsive-menu ul li a{
+    color: gainsboro; font-weight: bold;
+}
+.main-header .responsive-menu ul li:hover{ background-color: rgba(2, 44, 99, 0.7);}
+
+.open{ 
+    display: block;
+}
+ 
+}

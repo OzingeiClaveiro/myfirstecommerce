@@ -1,0 +1,134 @@
+*{ 
+    margin: 0; padding: 0;
+    font-family: 'Segoe UI';
+  
+}
+footer{ 
+  background-color: rgba(5, 92, 127, 1);
+}
+body{ 
+
+align-items: center;
+top: 0;
+
+}
+.corp-introducing head, strong{
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    justify-content: center;
+    background-color: rgba(5, 92, 127, 1);
+    padding: 12px;
+    color: aliceblue;
+}
+.corp-introducing #navbar{ 
+    justify-content: space-between;
+}
+/* ESTILIZANDO A NAVBAR */
+   .navbar-brand {
+      font-weight: 600;
+      font-size: 1.4rem;
+    }
+    .navbar-nav .nav-link {
+      color: #1e2c29;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #0d6efd;
+    }
+
+    /* CARDS DE PRODUTOS */
+.product-card img {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-actions {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .product-actions {
+  opacity: 1;
+}
+
+.product-actions button {
+  border: none;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 1.1rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.product-actions button:hover {
+  background-color: #000;
+}
+
+    /* MEGA DIV*/
+
+    #mega-div{ 
+    margin-top: 6rem;
+    text-align: center;
+    background-color: rgba(201, 197, 197, 0.6);
+    padding: 25px;
+    display: block;
+    }
+#mega-div h1{ 
+    font-size: 25px;
+    color:  rgb(31, 22, 44);
+}
+#mega-div b{
+    font-style: italic;
+    font-weight: lighter;
+    color: #000;
+}
+#mega-div #logos{ 
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* RODAPE DE INFORMACOES */
+
+footer h5 {
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+
+}
+
+@media (max-width: 1000px) {
+  body{ 
+    position: unset;
+
+}
+.produtos {
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.produtos .card{ 
+  padding: 1rem;
+  justify-content: center;
+  margin: 1rem; 
+  text-align: center;
+  width: 80%;
+}
+}
